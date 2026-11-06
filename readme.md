@@ -18,9 +18,9 @@ zypper addrepo https://download.opensuse.org/repositories/home:costin/openSUSE_T
 ```
 For openSUSE Leap:
 ```sh
-zypper addrepo https://download.opensuse.org/repositories/home:costin/openSUSE_Leap_16.0/home:costin.repo
+zypper addrepo https://download.opensuse.org/repositories/home:costin/openSUSE_Leap_16.1/home:costin.repo
 ```
-Replace *16.0*(x86_64 aarch64) with *15.6*(x86_64/i586 aarch64) if needed.\
+Replace *16.1*(x86_64 aarch64) with *16.0*(x86_64 aarch64) or *15.6*(x86_64/i586 aarch64) if needed.\
 And:
 ```sh
 zypper refresh
