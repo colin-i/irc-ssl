@@ -12,15 +12,15 @@ sudo apt-get install sirc
 ```
 \
 On openSUSE, run the following as __root__:\
-For openSUSE Tumbleweed(x86_64/i586 aarch64):
-```sh
-zypper addrepo https://download.opensuse.org/repositories/home:costin/openSUSE_Tumbleweed/home:costin.repo
-```
 For openSUSE Leap:
 ```sh
 zypper addrepo https://download.opensuse.org/repositories/home:costin/openSUSE_Leap_16.1/home:costin.repo
 ```
 Replace *16.1*(x86_64 aarch64) with *16.0*(x86_64 aarch64) or *15.6*(x86_64/i586 aarch64) if needed.\
+For openSUSE Tumbleweed(x86_64/i586 aarch64):
+```sh
+zypper addrepo https://download.opensuse.org/repositories/home:costin/openSUSE_Tumbleweed/home:costin.repo
+```
 And:
 ```sh
 zypper refresh
